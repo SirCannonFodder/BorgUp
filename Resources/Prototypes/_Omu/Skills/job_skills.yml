@@ -222,10 +222,10 @@
   id: Borg
   jobs: [ Borg ]
   skills:
-    Cargo: 2
-    Combat: 2
-    Engineering: 2
-    Medical: 2
+    Cargo: 3
+    Combat: 3
+    Engineering: 3
+    Medical: 3
   departments: [ Silicon ]
   commands: [ Silicon ]
 
